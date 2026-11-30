@@ -1,4 +1,5 @@
 _: {
+  colorize_icons = false;
   enable_notification_sounds = true;
   enable_overdrive = false;
   enable_power_sounds = true;

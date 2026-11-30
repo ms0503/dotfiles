@@ -4,7 +4,6 @@
     speed = 1.0;
   };
   app_icon_color = "on_surface_variant";
-  app_icon_colorize = true;
   button_borders = true;
   card_borders = true;
   clipboard_auto_paste = "auto";
@@ -27,6 +26,7 @@
     app_grid = false;
     auto_paste = "auto";
     categories = true;
+    colorize_icons = false;
     compact = false;
     dmenu.entry.ssh = {
       command = "awk '/^Host / { print $2 }' ~/.ssh/config";
@@ -88,6 +88,7 @@
   };
   password_style = "default";
   polkit_agent = true;
+  polkit_colorize_icons = false;
   popup_borders = true;
   popup_shadows = true;
   privacy = {
@@ -96,6 +97,7 @@
     screen_filter_regex = "";
   };
   screen_corners.enabled = false;
+  screen_time_colorize_icons = false;
   screen_time_enabled = true;
   screenshot = {
     confirm_region = false;

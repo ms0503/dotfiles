@@ -2,6 +2,7 @@ _: {
   background_opacity = 0.97;
   border = true;
   collapse_on_dismiss = true;
+  colorize_icons = false;
   enable_daemon = true;
   history_retention_hours = 0;
   layer = "overlay";
