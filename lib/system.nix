@@ -32,8 +32,10 @@ in
         config = {
           allowUnfree = true;
           permittedInsecurePackages = [
+            "clion-2026.2.4.1"
             "freeimage-3.18.0-unstable-2024-04-18"
             "qtwebkit-5.212.0-alpha4"
+            "rider-2026.2.4"
           ];
         };
         overlays = builtins.concatLists [
