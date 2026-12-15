@@ -28,6 +28,11 @@
             '';
         }
       );
+      blender = prev.blender.override {
+        inherit (final) blender;
+        cudaPackages = final.cudaPackages_13_4;
+        stdenv = final.gcc15Stdenv;
+      };
       discord-canary = pkgsDiscordCanary.discord-canary.override {
         unwrappedDiscord = pkgsDiscordCanary.discord-canary.unwrappedDiscord.overrideAttrs (
           _: prev': {
