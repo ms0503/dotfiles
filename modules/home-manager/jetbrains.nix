@@ -10,10 +10,10 @@ let
 in
 {
   config = mkIf cfg.enable {
-    home.packages = with pkgs.jetbrains; [
+    home.packages = with pkgs; [
       clion
-      gateway
-      idea
+      intellij-idea
+      jetbrains-gateway
       rider
       rust-rover
       webstorm
