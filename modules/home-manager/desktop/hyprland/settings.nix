@@ -261,6 +261,10 @@ in
           }
           {
             float = true;
+            match.class = "hyprland-file-picker";
+          }
+          {
+            float = true;
             match = {
               class = "jetbrains-.*";
               title = "win[0-9]+";
